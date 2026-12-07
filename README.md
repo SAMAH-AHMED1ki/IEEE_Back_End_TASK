@@ -10,9 +10,10 @@ Question 2:
 2. Loop
 3. Array
 4. Boolean
+
 Answer : 3- Array 
 ## HTTP & Network
-## HTTP & Network
+
 - End-user = User (the person who types google.com and presses Enter)
 - Client = Google Chrome (the program that sends the request)
 - Server = Google server, possibly in a data center (receives the request, processes it, and sends back the response)

@@ -19,3 +19,11 @@ Answer : 3- Array
 - Server = Google server, possibly in a data center (receives the request, processes it, and sends back the response)
 - HTTP method = GET
 - Status code = 200 OK
+
+
+## SQL
+
+SELECT name, city
+FROM users
+WHERE age > 20;
+<img width="1909" height="970" alt="Screenshot 2026-12-07 190749" src="https://github.com/user-attachments/assets/3c8f4c44-67c0-4123-b3e6-a67ab8077592" />
